@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: polivalente-site:latest
+    container_name: polivalente-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
