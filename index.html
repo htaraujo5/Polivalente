@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polivalente Transportes - Central de Atendimento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-200 flex flex-col justify-center items-center p-4 sm:p-8">
+
+    <!-- Background Decoration -->
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10">
+        <div class="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] rounded-full bg-blue-600/20 blur-[120px]"></div>
+        <div class="absolute top-[60%] -right-[10%] w-[50%] h-[50%] rounded-full bg-indigo-600/20 blur-[120px]"></div>
+    </div>
+
+    <!-- Main Container: Split Layout -->
+    <main class="w-full max-w-6xl mx-auto flex flex-col-reverse lg:flex-row items-center justify-center gap-12 lg:gap-20">
+        
+        <!-- Lado Esquerdo: Card de Contatos -->
+        <div class="w-full lg:w-1/2 glass-card rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden transition-transform hover:scale-[1.01] duration-300">
+            
+            <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-wide uppercase mb-2">
+                Central de Atendimento
+            </h1>
+            <p class="text-slate-400 mb-8">Entre em contato conosco pelos canais abaixo.</p>
+
+            <div class="w-16 h-1 bg-blue-500 rounded-full mb-10"></div>
+
+            <div class="space-y-8 text-left">
+                
+                <!-- Address -->
+                <div class="flex items-start space-x-5 group">
+                    <div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 group-hover:bg-blue-500/20 transition-colors duration-300 shadow-inner">
+                        <i class="fas fa-map-marker-alt text-blue-400 text-2xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xs text-slate-400 uppercase tracking-widest font-semibold mb-1">Endereço</h2>
+                        <p class="text-slate-200 text-lg leading-relaxed">
+                            R Mario Maziero, 190 - Santa Terezinha<br>
+                            Paulínia - SP, 13148-121
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-center space-x-5 group">
+                    <div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 group-hover:bg-blue-500/20 transition-colors duration-300 shadow-inner">
+                        <i class="fas fa-envelope text-blue-400 text-2xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xs text-slate-400 uppercase tracking-widest font-semibold mb-1">E-mail</h2>
+                        <a href="mailto:operacao@polivalentetransportes.com.br" class="text-slate-200 text-lg hover:text-blue-400 transition-colors duration-300">
+                            operacao@polivalentetransportes.com.br
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Phone -->
+                <div class="flex items-center space-x-5 group">
+                    <div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center shrink-0 group-hover:bg-blue-500/20 transition-colors duration-300 shadow-inner">
+                        <i class="fas fa-phone-alt text-blue-400 text-2xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xs text-slate-400 uppercase tracking-widest font-semibold mb-1">Telefones / WhatsApp</h2>
+                        <div class="flex flex-col gap-1">
+                            <a href="tel:+5519997293279" class="text-slate-200 text-xl font-medium hover:text-blue-400 transition-colors duration-300">
+                                (19) 99729-3279
+                            </a>
+                            <a href="tel:+5519997793279" class="text-slate-200 text-xl font-medium hover:text-blue-400 transition-colors duration-300">
+                                (19) 99779-3279
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Lado Direito: Banner / Logo -->
+        <div class="w-full lg:w-1/2 flex flex-col justify-center items-center">
+            <div class="relative w-full max-w-lg">
+                <!-- Imagem do Banner com borda branca via CSS filter -->
+                <img src="img/baner.png" alt="Polivalente Transportes" class="relative w-full object-contain" style="filter: drop-shadow(1px 0px 0px white) drop-shadow(-1px 0px 0px white) drop-shadow(0px 1px 0px white) drop-shadow(0px -1px 0px white) drop-shadow(1px 1px 0px white) drop-shadow(-1px -1px 0px white) drop-shadow(1px -1px 0px white) drop-shadow(-1px 1px 0px white) drop-shadow(0px 10px 15px rgba(0,0,0,0.5));">
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 text-slate-500 text-sm text-center">
+        &copy; <script>document.write(new Date().getFullYear())</script> Polivalente Transportes. Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
