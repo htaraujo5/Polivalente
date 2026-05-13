@@ -1,5 +1,4 @@
-# Coolify: deixe a rede padrão do stack (sem rede externa). Domínio no serviço "proxy", porta 80.
-# Dokploy: se usar Dokploy, troque para rede externa dokploy-network (ver documentação Dokploy).
+# Coolify: cadastre os domínios no serviço "web", porta 80 (não use mais "proxy").
 services:
   web:
     build: .
@@ -13,15 +12,3 @@ services:
       timeout: 3s
       retries: 10
       start_period: 10s
-
-  proxy:
-    build:
-      context: .
-      dockerfile: Dockerfile.proxy
-    image: polivalente-proxy:latest
-    depends_on:
-      web:
-        condition: service_healthy
-    expose:
-      - "80"
-    restart: unless-stopped
