@@ -1,7 +1,20 @@
+# Dokploy: na aba Domains, associe o domínio ao serviço "proxy" na porta 80 (não ao "web").
 services:
   web:
     build: .
     image: polivalente-site:latest
+    expose:
+      - "80"
+    restart: unless-stopped
+    networks:
+      - dokploy-network
+
+  proxy:
+    image: nginx:1.27-alpine
+    depends_on:
+      - web
+    volumes:
+      - ./nginx/reverse-proxy.conf:/etc/nginx/conf.d/default.conf:ro
     expose:
       - "80"
     restart: unless-stopped
