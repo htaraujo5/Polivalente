@@ -2,7 +2,12 @@ services:
   web:
     build: .
     image: polivalente-site:latest
-    container_name: polivalente-web
-    ports:
-      - "8080:80"
+    expose:
+      - "80"
     restart: unless-stopped
+    networks:
+      - dokploy-network
+
+networks:
+  dokploy-network:
+    external: true
